@@ -1,0 +1,38 @@
+{
+  "name": "taerabyte-theme",
+  "displayName": "TAERABYTE Theme",
+  "description": "hello world",
+  "version": "9.9.9",
+  "publisher": "1taerabyte",
+  "engines": {
+    "vscode": "^1.120.0"
+  },
+  "keywords": [
+    "dark",
+    "color theme",
+    "icon theme"
+  ],
+  "galleryBanner": {
+    "color": "#222222",
+    "theme": "dark"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "TAERABYTE THEME",
+        "uiTheme": "vs-dark",
+        "path": "./themes/TAERABYTE-THEME.json"
+      }
+    ],
+    "iconThemes": [
+      {
+        "id": "taerabyte",
+        "label": "TAERABYTE ICON", 
+        "path": "./icon/TAERABYTE-THEME-ICON.json" 
+      }
+    ]
+  }
+}
